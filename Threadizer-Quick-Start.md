@@ -1,8 +1,10 @@
+# Install
 The project is [published on npm](https://www.npmjs.com/package/@threadizer/core) so you simply need to install it:
 ```
 npm install @threadizer/core
 ```
 
+# Usage
 After what you can make your first thread pretty easily:
 ```javascript
 import Threadizer from "@threadizer/core";
