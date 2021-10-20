@@ -4,7 +4,7 @@ The project is published on npm so you simply need to install it:
 npm install @threadizer/core
 ```
 
-# Create a stream
+# Creating
 There are two ways to create a stream:
 1) Using the Threadizer class:
 ```javascript
@@ -19,7 +19,7 @@ import { Stream } from "@threadizer/core";
 const stream = new Stream(/* any data */)
 ```
 
-# Using a stream
+# Usage
 After what you can make your first stream pretty easily:
 
 ```javascript
