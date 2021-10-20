@@ -4,5 +4,5 @@
 [Manual](https://github.com/threadizer/core/wiki/Threadizer-Manual)
 
 # Stream
-Quick Start
-API Documentation and manual
+[Quick Start](https://github.com/threadizer/core/wiki/Stream-Quick-Start)  
+[API Documentation](https://github.com/threadizer/core/wiki/Stream-API-Documentation)
