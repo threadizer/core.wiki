@@ -1,0 +1,1 @@
+Discover more about streams into the ## [API & Documentation](https://github.com/threadizer/core/wiki/Stream-API-Documentation).
