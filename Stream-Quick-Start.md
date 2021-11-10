@@ -40,4 +40,4 @@ const thread = new Threadizer(( thread )=>{
 const results = await stream.pipe(thread);
 console.log(results); // Output "!dlrow olleh"
 ```
-You can chain `pipe` calls as many as you want.
+You can chain `pipe` calls as much as you want.
