@@ -1,1 +1,1 @@
-Discover [live examples](https://threadizer.github.io/core/).
+Check out [live examples](https://threadizer.github.io/core/).
