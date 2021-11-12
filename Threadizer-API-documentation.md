@@ -22,6 +22,9 @@ Send data as event from main thread to application
  - `type`: *(String)* The name of the event to transfer to the worker.
  - `data`: *(Any)* **Optional** Data or content to transfer to the worker.
 
+## clone()
+Create a clone of the current thread and return it.
+
 ## close( `timeout` )
 Send a close event to the worker so it can stop softly. It destroy the worker if timeout expired.
  - `timeout`: *(Number)* Milliseconds after what the worker will be forced destroyed.
